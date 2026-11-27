@@ -87,3 +87,7 @@ desktop.ini
 .idea/
 .vscode/
 *.swp
+
+# runtime db / backups
+pipeline/data/review.db
+*.bak
